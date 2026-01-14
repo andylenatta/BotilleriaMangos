@@ -1,0 +1,87 @@
+.navbar{
+    background-color: burlywood;
+}
+
+.navbar-brand img{
+    display: flex;
+    width:40px;
+    height: 50px;
+}
+
+.navbar-nav{
+    display: flex;
+    justify-content: space-between;
+}
+
+.site-logo{
+    display: flex;
+    padding-right: 15px;
+}
+
+.carousel-caption h5{
+    -webkit-text-stroke-width: 2px;
+    -webkit-text-stroke-color: black;
+    color: rgb(228, 131, 12);
+    font-size: 40px;
+}
+
+.img-fluid{
+    max-width: 100%;
+    height: auto;
+}
+
+.card{
+    width: 18rem;
+}
+
+.card-subtitle{
+    margin-bottom: 0.5rem;
+    color: grey;
+}
+
+.col .card{
+    background-color: burlywood;
+    border: 2px solid rgba(1, 110, 164, 0.711);
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    width: 7rem;
+    height: 7rem;
+    background-size: 100% 100%;
+}
+
+.carousel-control-prev-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='black' viewBox='0 0 16 16'%3E%3Cpath d='M11.354 1.646a.5.5 0 0 1 0 .708L6.707 8l4.647 5.646a.5.5 0 0 1-.708.708l-5-6a.5.5 0 0 1 0-.708l5-6a.5.5 0 0 1 .708 0z'/%3E%3C/svg%3E");
+}
+
+.carousel-control-next-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='black' viewBox='0 0 16 16'%3E%3Cpath d='M4.646 1.646a.5.5 0 0 0 0 .708L9.293 8l-4.647 5.646a.5.5 0 0 0 .708.708l5-6a.5.5 0 0 0 0-.708l-5-6a.5.5 0 0 0-.708 0z'/%3E%3C/svg%3E");
+}
+
+.card-footer button{
+    background-color: burlywood;
+    width: 250px;
+}
+
+.card-footer{
+    background-color: burlywood;
+}
+
+.collapse{
+    padding-top: 0.5rem;
+}
+
+.icon-login{
+    width: 30px;
+    padding-bottom: 0.7rem;
+}
+
+.icon-login2{
+    width: 34px;
+    padding-bottom: 0.7rem;
+}
+
+.icon-cart{
+    width: 32px;
+}
